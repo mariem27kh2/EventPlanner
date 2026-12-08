@@ -26,7 +26,7 @@ class EventController extends Controller
     $validated = $request->validate([
         'title' => 'required|string|max:255',
         'category_id' => 'required|integer',
-        'date' => 'required|date',
+        'date' => 'required|date|after_or_equal:now',
         'price' => 'required|numeric',
         'max_participants' => 'required|integer|min:1',
         'location' => 'required|string|max:255',
@@ -61,7 +61,7 @@ class EventController extends Controller
         $validated = $request->validate([
             'title' => 'required|string|max:255',
             'description' => 'required|string',
-            'date' => 'required|date',
+            'date' => 'required|date|after_or_equal:now',
             'location' => 'required|string|max:255',
             'max_participants' => 'required|integer|min:1',
             'category_id' => 'required|integer',

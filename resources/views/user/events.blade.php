@@ -72,6 +72,11 @@
                     <p class="text-sm text-gray-500 mb-2"><strong>Lieu:</strong> {{ $event->location }}</p>
                     <p class="text-sm text-gray-500 mb-2"><strong>Prix:</strong> {{ number_format($event->price, 2) }} €</p> {{-- PRICE ADDED --}}
                     <p class="text-sm text-gray-500 mb-4"><strong>Places restantes:</strong> {{ $event->available_spots }}</p>
+                    @if($event->available_spots <= 0)
+                        <span class="inline-block bg-red-100 text-red-700 text-sm font-semibold px-3 py-1 rounded-full mb-4">
+                            Complet
+                        </span>
+                    @endif
 
                     <a href="{{ route('user.event.show', $event->id) }}" class="block text-center bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700">
                         Voir les détails

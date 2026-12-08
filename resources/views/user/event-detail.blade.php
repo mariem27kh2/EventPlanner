@@ -93,6 +93,9 @@
         <div class="bg-red-100 text-red-700 p-4 rounded text-center font-semibold">
             Cet événement est complet.
         </div>
+        <button type="button" disabled class="w-full bg-gray-400 text-white py-4 rounded text-lg font-bold cursor-not-allowed opacity-60">
+            S'inscrire à cet événement
+        </button>
 
     @else
         <form method="POST" action="{{ route('user.event.register', $event->id) }}">

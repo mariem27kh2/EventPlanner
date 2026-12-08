@@ -51,7 +51,7 @@ class RegistrationController extends Controller
             'registered_at' => now(),
         ]);
 
-        return back()->with('success', 'Inscription réussie.');
+        return back()->with('success', 'Inscription confirmée');
     }
 
 

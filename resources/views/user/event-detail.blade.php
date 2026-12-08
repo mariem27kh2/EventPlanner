@@ -85,8 +85,8 @@
 <section id="book" class="max-w-3xl mx-auto px-10 pb-16">
 
     @if($isRegistered)
-        <div class="bg-purple-100 text-purple-700 p-4 rounded text-center font-semibold">
-            Vous êtes déjà inscrit à cet événement.
+        <div class="bg-green-100 text-green-700 p-4 rounded text-center font-semibold">
+            {{ session('success', 'Vous êtes déjà inscrit à cet événement.') }}
         </div>
 
     @elseif($event->available_spots <= 0)
